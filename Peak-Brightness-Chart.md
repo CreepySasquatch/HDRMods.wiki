@@ -1,6 +1,9 @@
 **Note: Your display's peak brightness may vary slightly due to manufacturer tolerances.**
 
-Chart is meant to be an approximation only. 
+Chart is meant to be an approximation only and will lean toward being conservative to account for variances in manufacturer tolerances.
+For example, if a True Black 400 monitor can reach 470 peak brightness in some instances, then 450 will be listed instead.
+
+We recommend running your own HDR Calibrations and comparing your results with what is listed on the chart.
 
 # Alienware
 
