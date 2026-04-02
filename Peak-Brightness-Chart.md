@@ -23,4 +23,5 @@ We recommend running your own HDR Calibrations and comparing your results with w
 | XG27AQWMG | | ✅ | 1500 | 500 | |
 
 # Samsung
-
+| Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness | Special Notes |
+|-------|-------|----------|-----------------|--------------------|---------------|
