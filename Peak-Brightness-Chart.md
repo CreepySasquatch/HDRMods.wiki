@@ -9,4 +9,4 @@
 | Brand | Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness | Special Notes |
 |-------|-------|-------|----------|-----------------|--------------------|---------------|
 | LG | C2 | ✅ | | 800, 700 for 42 inch model | | |
-| ROG Strix | XG27AQWMG | | ✅ | 900 | 500 | Reported by Spuddeh |
+| ROG Strix | XG27AQWMG | | ✅ | 1500 | 500 | |
