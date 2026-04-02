@@ -1,0 +1,12 @@
+**Legend**
+
+✅: Mode Available
+
+**Note:** Your display's peak brightness may vary slightly due to manufacturer tolerances.  Chart is meant to be an approximation only. 
+
+# Peak Brightness Chart
+
+| Brand | Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness | Special Notes |
+|-------|-------|-------|----------|-----------------|--------------------|---------------|
+| LG | C2 | ✅ | | 800, 700 for 42 inch model | | |
+
