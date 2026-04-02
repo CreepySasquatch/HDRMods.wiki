@@ -1,4 +1,5 @@
-**Note:** Your display's peak brightness may vary slightly due to manufacturer tolerances.  Chart is meant to be an approximation only. 
+**Note: Your display's peak brightness may vary slightly due to manufacturer tolerances.**
+Chart is meant to be an approximation only. 
 
 # Alienware
 
