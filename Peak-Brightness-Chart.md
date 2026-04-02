@@ -7,21 +7,21 @@ We recommend running your own HDR Calibrations and comparing your results with w
 
 # Alienware
 
-| Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness | Special Notes |
-|-------|-------|----------|-----------------|--------------------|---------------|
-| AW3423DWF | | ✅ | 1000 | 450 | |
+| Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness |
+|-------|-------|----------|-----------------|--------------------|
+| AW3423DWF | | ✅ | 1000 | 450 |
 
 
 # LG
-| Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness | Special Notes |
-|-------|-------|----------|-----------------|--------------------|---------------|
-| C2 | ✅ | | 800, 700 for 42 inch model | | |
+| Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness |
+|-------|-------|----------|-----------------|--------------------|
+| C2 | ✅ | | 800, 700 for 42 inch model | |
 
 # ROG
-| Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness | Special Notes |
-|-------|-------|----------|-----------------|--------------------|---------------|
-| XG27AQWMG | | ✅ | 1500 | 500 | |
+| Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness |
+|-------|-------|----------|-----------------|--------------------|
+| XG27AQWMG | | ✅ | 1500 | 500 |
 
 # Samsung
-| Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness | Special Notes |
-|-------|-------|----------|-----------------|--------------------|---------------|
+| Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness |
+|-------|-------|----------|-----------------|--------------------|
