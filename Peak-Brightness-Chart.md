@@ -8,7 +8,7 @@
 
 | Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness | Special Notes |
 |-------|-------|----------|-----------------|--------------------|---------------|
-| Alienware | AW3423DWF | | ✅ | 1000 | 450 | |
+| AW3423DWF | | ✅ | 1000 | 450 | |
 
 
 # LG
