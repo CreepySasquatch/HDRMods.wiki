@@ -8,5 +8,6 @@
 
 | Brand | Model | HGIG? | TB Mode? | Peak Brightness | TB Peak Brightness | Special Notes |
 |-------|-------|-------|----------|-----------------|--------------------|---------------|
+| Alienware | AW3423DWF | | ✅ | 1000 | 450 | |
 | LG | C2 | ✅ | | 800, 700 for 42 inch model | | |
 | ROG Strix | XG27AQWMG | | ✅ | 1500 | 500 | |
